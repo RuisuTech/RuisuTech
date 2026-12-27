@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-labelledby="footer-title footer-desc">
+  <title id="footer-title">La luz queda encendida. — RuisuTech</title>
+  <desc id="footer-desc">Cierre con ornamento, la frase La luz queda encendida, un boleto que dice Admit one · Pasa, siéntate, la firma Hecho con cariño · RuisuTech y el enlace de regreso a ruisu.tech.</desc>
+
+  <defs>
+    <clipPath id="cardClip">
+      <rect x="8" y="8" width="1184" height="264" rx="28"/>
+    </clipPath>
+
+    <radialGradient id="footerGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#3b82f6" stop-opacity=".16"/>
+      <stop offset=".45" stop-color="#2563eb" stop-opacity=".06"/>
+      <stop offset=".75" stop-color="#2563eb" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="lineL" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#60a5fa" stop-opacity="0"/>
+      <stop offset="1" stop-color="#60a5fa" stop-opacity=".42"/>
+    </linearGradient>
+
+    <linearGradient id="lineR" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#60a5fa" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#60a5fa" stop-opacity="0"/>
+    </linearGradient>
+
+    <filter id="closingGlow" x="-20%" y="-60%" width="140%" height="220%">
+      <feDropShadow dx="0" dy="0" stdDeviation="16" flood-color="#60a5fa" flood-opacity=".22"/>
+    </filter>
+
+    <filter id="starGlow" x="-200%" y="-200%" width="500%" height="500%">
+      <feDropShadow dx="0" dy="0" stdDeviation="5" flood-color="#60a5fa" flood-opacity=".55"/>
+    </filter>
+  </defs>
+
+  <!-- Tarjeta de vidrio -->
+  <rect x="8" y="8" width="1184" height="264" rx="28" fill="#080b12"/>
+  <g clip-path="url(#cardClip)">
+    <ellipse cx="600" cy="10" rx="560" ry="190" fill="url(#footerGlow)"/>
+  </g>
+  <rect x="8" y="8" width="1184" height="264" rx="28" fill="none" stroke="#94a3b8" stroke-opacity=".12" stroke-width="1"/>
+
+  <!-- Ornamento -->
+  <line x1="486" y1="49" x2="574" y2="49" stroke="url(#lineL)" stroke-width="1"/>
+  <text x="600" y="55" text-anchor="middle" font-family="'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif" font-size="17" fill="#93c5fd" filter="url(#starGlow)">✦</text>
+  <line x1="626" y1="49" x2="714" y2="49" stroke="url(#lineR)" stroke-width="1"/>
+
+  <!-- Frase de cierre -->
+  <text x="600" y="120" text-anchor="middle" font-family="'Cormorant Garamond', 'Iowan Old Style', Georgia, 'Times New Roman', serif" font-size="44" font-style="italic" font-weight="500" letter-spacing=".4" fill="#e7effd" filter="url(#closingGlow)">La luz queda encendida.</text>
+
+  <!-- Boleto -->
+  <line x1="410" y1="146" x2="790" y2="146" stroke="#60a5fa" stroke-opacity=".3" stroke-width="1" stroke-dasharray="5 5"/>
+  <text x="600" y="167" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, 'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="500" letter-spacing="3.2" fill="#bfdbfe" fill-opacity=".72"><tspan fill="#93c5fd" fill-opacity=".7">✦</tspan>   ADMIT ONE · PASA, SIÉNTATE   <tspan fill="#93c5fd" fill-opacity=".7">✦</tspan></text>
+  <line x1="410" y1="178" x2="790" y2="178" stroke="#60a5fa" stroke-opacity=".3" stroke-width="1" stroke-dasharray="5 5"/>
+
+  <!-- Firma -->
+  <text x="600" y="212" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, 'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="500" letter-spacing="3" fill="#74859f">HECHO CON CARIÑO · <tspan fill="#93c5fd">RUISUTECH</tspan> ✦ 2026</text>
+
+  <!-- Regreso -->
+  <text x="600" y="241" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, 'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="500" letter-spacing="3" fill="#93c5fd">← RUISU.TECH</text>
+  <line x1="540" y1="248" x2="660" y2="248" stroke="#93c5fd" stroke-opacity=".45" stroke-width="1"/>
+</svg>
