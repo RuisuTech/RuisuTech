@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://portfolio.ruisu.tech" target="_blank" rel="noopener noreferrer">
-  <img src="./assets/hero.svg" alt="RUISU. — Jose Luis Guzman · Desarrollador de Software · Web, Mobile & AI. Portada con una figura anónima de pelo largo sosteniendo una rosa azul, el símbolo de Ado." width="100%" />
+  <img src="./assets/hero.jpg" alt="RUISU. — Jose Luis Guzman · Desarrollador de Software · Web, Mobile & AI. Portada nocturna con Abo, el chibi de Ado, y una bandera de Ado sobre la Tierra." width="100%" />
 </a>
 
 <br />
@@ -129,7 +129,7 @@ Soy **Jose Luis Guzman**, desarrollador de software enfocado en la construcción
 <div align="center">
 
 <a href="https://ruisu.tech" target="_blank" rel="noopener noreferrer">
-  <img src="./assets/footer.svg" alt="La luz queda encendida. — Admit one · Pasa, siéntate · Hecho con cariño · RuisuTech ✦ 2026" width="100%" />
+  <img src="./assets/footer.jpg" alt="RUISUTECH — Abo, el peluche de Ado, con una rosa roja y su rosa azul sobre un fondo espacial." width="100%" />
 </a>
 
 </div>
